@@ -87,7 +87,7 @@ In this wiki, Section 1 needs to be performed first. From Section 2 on, each sec
 - To **monitor the training** online by exploiting tensorboard, check the `Savepath` printed on the terminal by the above script. Access the docker container from another terminal and reach the `scripts` folder (see Section 1 above) and then run:
 
     ```bash
-    tensorboard --logdir <Savepath>
+    python -m tensorboard.main --logdir=<Savepath>
     ```
 
     Open in the browser the link returned in the terminal by the above command and wait for the first training data to be saved (this may require some time). 
