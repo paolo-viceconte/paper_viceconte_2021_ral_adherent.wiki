@@ -162,6 +162,8 @@ where the output returned by the last command should include the gpu, i.e. shoul
 
 ## 11. Install ADHERENT
 
+Install ADHERENT within the docker container by:
+
 ```bash
 cd ~/git/adherent
 pip install -e .
