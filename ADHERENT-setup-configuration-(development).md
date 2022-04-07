@@ -177,4 +177,4 @@ docker stop <image>
 
 where `<image>` is the one chosen at Step 9 above. 
 
-At this stage, you will have a stopped container, ready to be activated again to follow the the ["ADHERENT scripts execution" wiki TODO](TODO).  Notice that, if you want to prepare more than one of the possible containers listed in Step 9 above, you need to repeat Steps 9, 10 (optionally), 11 and 12 for each of them.
+At this stage, you will have a stopped container, ready to be activated again to follow the the [ADHERENT scripts execution (development)](https://github.com/paolo-viceconte/paper_viceconte_2021_ral_adherent/wiki/ADHERENT-scripts-execution-(development)).  Notice that, if you want to prepare more than one of the possible containers listed in Step 9 above, you need to repeat Steps 9, 10 (optionally), 11 and 12 for each of them.
