@@ -45,12 +45,18 @@ Save and run:
 source ~/.bashrc
 ```
 
-## 4. Pull a pre-built docker image 
+## 4. Pull pre-built docker images 
 
-Pull the `adherent-docker-dev` image (~7G) by:
+If you are not interested in exploiting the gpu when using the framework, pull the `adherent-docker-dev` image (~7G) by:
 
 ```bash
 docker pull ghcr.io/paolo-viceconte/adherent-docker-dev:latest
+```
+
+On the contrary, if you want to configure a setup allowing to exploit the gpu for adherent, pull the `adherent-docker-dev-gpu` image (~10.5G) by:
+
+```bash
+docker pull ghcr.io/paolo-viceconte/adherent-docker-dev-gpu:latest
 ```
 
 ## 5. Customize `devenv` container launch configuration files
