@@ -130,6 +130,15 @@ where `<image>` is one of the possibilities listed in Step 6 above. Notice that:
 - for `adherent_dev_joystick`, Step 8 above needs to be followed first 
 - for `adherent_dev_joystick_gpu`, both Step 7 and Step 8 above need to be followed first
 
+## 10. Install ADHERENT
+
+Install ADHERENT in editable mode within the docker container by:
+
+```bash
+cd ~/git/adherent
+pip install -e .
+```
+
 ## 11. [TO CHECK] GPU configuration - part 2 (optional)
 
 If you used the `adherent_dev_gpu` or the `adherent_dev_joystick_gpu` image listed in Step 5 above, check that the gpu can be seen within the container by: 
@@ -159,15 +168,6 @@ tf.config.list_physical_devices('GPU')
 
 where the output returned by the last command should include the gpu, i.e. should not be `[]`.
 
-
-## 11. Install ADHERENT
-
-Install ADHERENT in editable mode within the docker container by:
-
-```bash
-cd ~/git/adherent
-pip install -e .
-```
 
 ## 12: Stop the docker container
 
