@@ -152,6 +152,10 @@ Then, update some cuda-related libraries in the container (the password for root
 
 ```bash
 sudo apt-get update
+sudo apt-get install libcudnn8
+
+---
+
 sudo apt-get install cuda-cudart-11-1
 sudo apt-get install libcublas-11.1
 sudo apt-get install libcusparse-11.1
@@ -159,7 +163,7 @@ sudo apt-get install libcusolver-11.1
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-11.1/lib64
 ```
  
-and check that the gpu can be seen from python by running `ipython` and then inside:
+and check that the gpu can be seen from python by running `python -m IPython` and then inside:
 
 ```bash
 import tensorflow as tf
