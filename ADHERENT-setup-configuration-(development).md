@@ -139,7 +139,7 @@ cd ~/git/adherent
 pip install -e .
 ```
 
-## 11. [TO CHECK] GPU configuration - part 2 (optional)
+## 11. GPU configuration - part 2 (optional)
 
 If you used the `adherent_dev_gpu` or the `adherent_dev_joystick_gpu` image listed in Step 5 above, check that the gpu can be seen within the container by: 
 
@@ -153,14 +153,6 @@ Then, update some cuda-related libraries in the container (the password for root
 ```bash
 sudo apt-get update
 sudo apt-get install libcudnn8
-
----
-
-sudo apt-get install cuda-cudart-11-1
-sudo apt-get install libcublas-11.1
-sudo apt-get install libcusparse-11.1
-sudo apt-get install libcusolver-11.1
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-11.1/lib64
 ```
  
 and check that the gpu can be seen from python by running `python -m IPython` and then inside:
