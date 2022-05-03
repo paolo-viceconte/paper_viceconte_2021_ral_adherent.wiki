@@ -155,7 +155,13 @@ sudo apt-get update
 sudo apt-get install libcudnn8
 ```
  
-and check that the gpu can be seen from python by running `python -m IPython` and then inside:
+Then check that the gpu can be seen by installing and launching `ipython` by:
+```
+python -m pip install ipython
+python -m IPython
+```
+
+and then running in the interactive window:
 
 ```bash
 import tensorflow as tf
