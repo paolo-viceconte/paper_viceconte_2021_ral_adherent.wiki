@@ -147,13 +147,6 @@ If you used the `adherent_dev_gpu` or the `adherent_dev_joystick_gpu` image list
 cat /proc/driver/nvidia/gpus/0000\:01\:00.0/information 
 nvidia-smi
 ```
-
-Then, update some cuda-related libraries in the container (the password for root access coincides with the user name):
-
-```bash
-sudo apt-get update
-sudo apt-get install libcudnn8
-```
  
 Then check that the gpu can be seen by installing and launching `ipython` by:
 ```
