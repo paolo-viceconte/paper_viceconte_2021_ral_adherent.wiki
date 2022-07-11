@@ -102,6 +102,31 @@ cat /proc/driver/nvidia/gpus/0000\:01\:00.0/information
 nvidia-smi
 ```
 
+<details>
+<summary>For Nvidia GeForce 30 series GPU onwards</summary>
+
+Add the Nvidia Docker Engine repository:
+
+```
+curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | \
+  sudo apt-key add -
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
+curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | \
+  sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+sudo apt-get update
+```
+
+And then install the `nvidia-docker2` plugin:
+
+```
+sudo apt-get install -y nvidia-docker2
+sudo pkill -SIGHUP dockerd
+```
+
+
+</details>
+
+
 
 ## 8. Joystick configuration (optional)
 
