@@ -103,7 +103,7 @@ nvidia-smi
 ```
 
 <details>
-<summary>For Nvidia GeForce 30 series GPU onwards</summary>
+<summary>For Nvidia GeForce 30 series GPU onwards :warning:</summary>
 
 Add the Nvidia Docker Engine repository:
 
